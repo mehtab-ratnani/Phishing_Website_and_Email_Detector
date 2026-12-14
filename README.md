@@ -3,5 +3,5 @@ A machine learning project built in Google Colab to detect phishing website and 
 
 
 ## Collaborators
-- [@vanishvendani0708](https://github.com/vanishvendani0708)
+- [@Vanishvendani0708](https://github.com/Vanishvendani0708)
 - [@kabeerabdul306](https://github.com/kabeerabdul306)
